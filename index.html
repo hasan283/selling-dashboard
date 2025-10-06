@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HkCoder - Dashboard - Selling The Daily Fashion</title>
+    <link rel="icon" type="image/x-icon" href="./assets/images/logo/favicon.png">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/root.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <!-- Header Section -->
+    <!-- Header Section -->
+    <header class="header">
+        <!-- Navigation Header -->
+        <nav class="header-navbar">
+            <div class="container-fluid">
+                <div class="header-container d-flex justify-content-between align-items-center">
+                    <div class="header-left d-flex justify-content-left align-items-center">
+                        <div class="toggle-buttons">
+                            <!-- Open Button -->
+                            <button class="btn px-1 py-0 open-btn me-2">
+                                <img src="./assets/images/icons/toggleOpen.svg" alt="Toggle Open">
+                            </button>
+                            <!-- Close Button -->
+                            <button style="display: none;" class="btn close-btn px-1 py-0">
+                                <img src="./assets/images/icons/toggleClose.svg" alt="Toggle Close">
+                            </button>
+                        </div>
+                        <div class="logo">
+                            <a href="./index.html">
+                                <img src="./assets/images/logo/logo.png" alt="Logo">
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="header-right d-flex align-items-center">
+                        <!-- Header Messaging Option -->
+                        <div class="messaging-option">
+                            <ul class="d-flex align-items-center">
+                                <li><a class="message-item message fs-6 py-2 d-flex align-items-start" href="#"><i
+                                            class="fa-solid fa-envelope"></i> <span
+                                            style="width: 5px; height: 5px; border-radius: 50%; background: red; display: block;"></span></a>
+                                </li>
+                                <li><a class="message-item notification fs-6 py-2 d-flex align-items-start" href="#"><i
+                                            class="fa-solid fa-bell"></i> <span
+                                            style="width: 5px; height: 5px; border-radius: 50%; background: red; display: block;"></span></a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- Profile Action -->
+                        <div class="btn-group profile-action">
+
+                            <button type="button" class="btn dropdown-toggle profile-image" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                <div class="d-flex align-items-center">
+                                    <img src="./assets/images/profile/profile-image.jpg" alt="Profile Image">
+                                    <div class="profile-details ps-2">
+                                        <span class="name d-block">Karisma Nihan</span>
+                                        <span class="info">CEO</span>
+                                    </div>
+                                </div>
+                            </button>
+                            <ul class="dropdown-menu">
+                                <div class="profile-details dropdown-item fs-6 py-2">
+                                    <p class="name d-block">Karisma Nihan</p>
+                                    <p class="info mb-0">CEO</p>
+                                </div>
+                                <!-- <li><a class="dropdown-item fs-6 py-2 d-flex align-items-start" href="#">Message <span
+                                            style="width: 5px; height: 5px; border-radius: 50%; background: red; display: block;"></span></a>
+                                </li> -->
+                                <li><a class="dropdown-item fs-6 py-2" href="#">Profile</a></li>
+                                <li><a class="dropdown-item fs-6 py-2" href="#">Setting</a></li>
+                                <li><a class="dropdown-item fs-6 py-2" href="#">Invite</a></li>
+                                <li><a class="dropdown-item fs-6 py-2" href="#">Logout</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Container -->
+    <!-- Main Container -->
+    <!-- Main Container -->
+    <div class="main-container d-flex">
+        <!-- SIdebar -->
+        <aside class="sidebar" id="side_nav">
+            <div class="sidebar-container">
+                <ul class="list-sidebar px-0">
+                    <li>
+                        <a class="sidebarActive" href="./index.html"><i class="fas fa-tachometer-alt"></i>
+
+                            Dashboard</a>
+                    </li>
+                    <li><a href="./orders.html">
+                            <i class="fas fa-shopping-bag"></i>
+                            Orders
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./shipping.html"><i class="fas fa-truck-fast"></i>
+                            Shipping</a>
+                    </li>
+                    <li>
+                        <a href="./overview.html"><i class="fas fa-chart-bar"></i>
+
+                            Overview </a>
+                    </li>
+                    <li>
+                        <a href="./products.html"><i class="fas fa-box"></i>
+                            Products </a>
+                    </li>
+                    <li>
+                        <a href="./history.html"><i class="fas fa-history"></i>
+                            History </a>
+                    </li>
+                    <li><a href="./customers.html"><i class="fas fa-users"></i>
+                            Customers</a></li>
+                </ul>
+
+                <ul class="list-sidebar-bottom sticky-bottom px-0">
+                    <li>
+                        <a href="./support.html"><i class="fas fa-headset"></i>
+                            Support & Help</a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fas fa-arrow-right-from-bracket"></i>
+                            Log Out</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </aside>
+        <!-- Overlay for mobile view -->
+        <div class="overlay" id="overlay"></div>
+
+        <!-- Body Container -->
+        <div class="body-container">
+            <!-- Dashboard -->
+            <div class="dashboard">
+                <div class="dashboard-container">
+                    <!-- Display Content -->
+                    <div class="display-content">
+
+                        <!-- Market Overview Section -->
+                        <div class="market-overview">
+                            <div class="container-fluid">
+                                <h4 class="title-name">Dashboard Overview</h4>
+                                <div class="row g-4">
+                                    <!-- Bitcoin Card -->
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="market-card rising">
+                                            <div class="symbol">
+                                                <i class="fa-solid fa-dollar-sign"></i>
+                                                <span>Total Earning</span>
+                                            </div>
+                                            <div class="price">
+                                                <h3>$24,650.20</h3>
+                                                <span class="change positive">+3.34%</span>
+                                            </div>
+                                            <div class="sparkLine">
+                                                <svg viewBox="0 0 200 50" preserveAspectRatio="none">
+                                                    <defs>
+                                                        <linearGradient id="sparkLineGradient1" x1="0%" y1="0%" x2="0%"
+                                                            y2="100%">
+                                                            <stop offset="0%" style="stop-color:rgba(0,255,127,0.2)" />
+                                                            <stop offset="100%" style="stop-color:rgba(0,255,127,0)" />
+                                                        </linearGradient>
+                                                    </defs>
+                                                    <path class="area"
+                                                        d="M0 35 L20 32 L40 34 L60 28 L80 25 L100 22 L120 24 L140 20 L160 22 L180 18 L200 20 L200 50 L0 50 Z">
+                                                    </path>
+                                                    <path class="line"
+                                                        d="M0 35 L20 32 L40 34 L60 28 L80 25 L100 22 L120 24 L140 20 L160 22 L180 18 L200 20">
+                                                    </path>
+                                                    <g class="dots">
+                                                        <circle cx="0" cy="35" r="2"></circle>
+                                                        <circle cx="20" cy="32" r="2"></circle>
+                                                        <circle cx="40" cy="34" r="2"></circle>
+                                                        <circle cx="60" cy="28" r="2"></circle>
+                                                        <circle cx="80" cy="25" r="2"></circle>
+                                                        <circle cx="100" cy="22" r="2"></circle>
+                                                        <circle cx="120" cy="24" r="2"></circle>
+                                                        <circle cx="140" cy="20" r="2"></circle>
+                                                        <circle cx="160" cy="22" r="2"></circle>
+                                                        <circle cx="180" cy="18" r="2"></circle>
+                                                        <circle cx="200" cy="20" r="2"></circle>
+                                                    </g>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- EUR/USD Card -->
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="market-card falling">
+                                            <div class="symbol">
+                                                <i class="fa-solid fa-dollar-sign"></i>
+                                                <span>Total Cancelled</span>
+                                            </div>
+                                            <div class="price">
+                                                <h3>$4,190.534</h3>
+                                                <span class="change negative">-0.17%</span>
+                                            </div>
+                                            <div class="sparkLine">
+                                                <svg viewBox="0 0 200 50" preserveAspectRatio="none">
+                                                    <defs>
+                                                        <linearGradient id="sparkLineGradient2" x1="0%" y1="0%" x2="0%"
+                                                            y2="100%">
+                                                            <stop offset="0%" style="stop-color:rgba(255,69,58,0.2)" />
+                                                            <stop offset="100%" style="stop-color:rgba(255,69,58,0)" />
+                                                        </linearGradient>
+                                                    </defs>
+                                                    <path class="area"
+                                                        d="M0 25 L20 28 L40 32 L60 29 L80 33 L100 35 L120 31 L140 34 L160 30 L180 33 L200 31 L200 50 L0 50 Z">
+                                                    </path>
+                                                    <path class="line"
+                                                        d="M0 25 L20 28 L40 32 L60 29 L80 33 L100 35 L120 31 L140 34 L160 30 L180 33 L200 31">
+                                                    </path>
+                                                    <g class="dots">
+                                                        <circle cx="0" cy="25" r="2"></circle>
+                                                        <circle cx="20" cy="28" r="2"></circle>
+                                                        <circle cx="40" cy="32" r="2"></circle>
+                                                        <circle cx="60" cy="29" r="2"></circle>
+                                                        <circle cx="80" cy="33" r="2"></circle>
+                                                        <circle cx="100" cy="35" r="2"></circle>
+                                                        <circle cx="120" cy="31" r="2"></circle>
+                                                        <circle cx="140" cy="34" r="2"></circle>
+                                                        <circle cx="160" cy="30" r="2"></circle>
+                                                        <circle cx="180" cy="33" r="2"></circle>
+                                                        <circle cx="200" cy="31" r="2"></circle>
+                                                    </g>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- USD/JPY Card -->
+                                    <div class="col-lg-4 col-md-12">
+                                        <div class="market-card rising">
+                                            <div class="symbol">
+                                                <i class="fa-solid fa-truck-fast"></i>
+                                                <span>Total Shipping</span>
+                                            </div>
+                                            <div class="price">
+                                                <h3>60K ITEMS</h3>
+                                                <span class="change positive">+2.45%</span>
+                                            </div>
+                                            <div class="sparkLine">
+                                                <svg viewBox="0 0 200 50" preserveAspectRatio="none">
+                                                    <defs>
+                                                        <linearGradient id="sparkLineGradient3" x1="0%" y1="0%" x2="0%"
+                                                            y2="100%">
+                                                            <stop offset="0%" style="stop-color:rgba(0,255,127,0.2)" />
+                                                            <stop offset="100%" style="stop-color:rgba(0,255,127,0)" />
+                                                        </linearGradient>
+                                                    </defs>
+                                                    <path class="area"
+                                                        d="M0 30 L20 28 L40 25 L60 29 L80 26 L100 23 L120 27 L140 24 L160 21 L180 25 L200 22 L200 50 L0 50 Z">
+                                                    </path>
+                                                    <path class="line"
+                                                        d="M0 30 L20 28 L40 25 L60 29 L80 26 L100 23 L120 27 L140 24 L160 21 L180 25 L200 22">
+                                                    </path>
+                                                    <g class="dots">
+                                                        <circle cx="0" cy="30" r="2"></circle>
+                                                        <circle cx="20" cy="28" r="2"></circle>
+                                                        <circle cx="40" cy="25" r="2"></circle>
+                                                        <circle cx="60" cy="29" r="2"></circle>
+                                                        <circle cx="80" cy="26" r="2"></circle>
+                                                        <circle cx="100" cy="23" r="2"></circle>
+                                                        <circle cx="120" cy="27" r="2"></circle>
+                                                        <circle cx="140" cy="24" r="2"></circle>
+                                                        <circle cx="160" cy="21" r="2"></circle>
+                                                        <circle cx="180" cy="25" r="2"></circle>
+                                                        <circle cx="200" cy="22" r="2"></circle>
+                                                    </g>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Chart Section -->
+                        <div class="chart-section">
+                            <div class="container-fluid">
+                                <div class="row">
+                                    <!-- Main Chart -->
+                                    <div class="col-lg-6 col-md-12 pt-4">
+                                        <div class="main-chart">
+                                            <div class="chart-header">
+                                                <div class="chart-title">
+                                                    <h2>Earning Revenue</h2>
+                                                    <span class="timeframe">4H Chart</span>
+                                                </div>
+                                                <div class="chart-controls">
+                                                    <button class="chartTime-btn"
+                                                        onclick="setActiveButton(this)">1D</button>
+                                                    <button class="chartTime-btn active"
+                                                        onclick="setActiveButton(this)">1W</button>
+                                                    <button class="chartTime-btn"
+                                                        onclick="setActiveButton(this)">1M</button>
+                                                    <button class="chartTime-btn"
+                                                        onclick="setActiveButton(this)">1Y</button>
+                                                </div>
+                                            </div>
+                                            <div class="chart-container">
+                                                <div class="chart-grid"></div>
+                                                <div class="chart-y-axis">
+                                                    <span>50,900</span>
+                                                    <span>50,800</span>
+                                                    <span>50,700</span>
+                                                    <span>50,600</span>
+                                                    <span>50,500</span>
+                                                </div>
+                                                <div class="chart-x-axis">
+                                                    <span>1D</span>
+                                                    <span>2D</span>
+                                                    <span>3D</span>
+                                                    <span>4D</span>
+                                                    <span>5D</span>
+                                                    <span>6D</span>
+                                                    <span>7D</span>
+                                                </div>
+                                                <div class="chart-line">
+                                                    <svg viewBox="0 0 1000 400" preserveAspectRatio="none">
+                                                        <defs>
+                                                            <linearGradient id="chartGradient" x1="0%" y1="0%" x2="0%"
+                                                                y2="100%">
+                                                                <stop offset="0%"
+                                                                    style="stop-color:rgba(0,255,127,0.2)" />
+                                                                <stop offset="100%"
+                                                                    style="stop-color:rgba(0,255,127,0)" />
+                                                            </linearGradient>
+                                                        </defs>
+                                                        <path class="chart-area"
+                                                            d="M0 300 L100 280 L200 320 L300 260 L400 290 L500 240 L600 270 L700 220 L800 250 L900 200 L1000 230 L1000 400 L0 400 Z">
+                                                        </path>
+                                                        <path class="chart-stroke"
+                                                            d="M0 300 L100 280 L200 320 L300 260 L400 290 L500 240 L600 270 L700 220 L800 250 L900 200 L1000 230">
+                                                        </path>
+                                                        <g class="price-points">
+                                                            <circle cx="0" cy="300" r="4"></circle>
+                                                            <circle cx="100" cy="280" r="4"></circle>
+                                                            <circle cx="200" cy="320" r="4"></circle>
+                                                            <circle cx="300" cy="260" r="4"></circle>
+                                                            <circle cx="400" cy="290" r="4"></circle>
+                                                            <circle cx="500" cy="240" r="4"></circle>
+                                                            <circle cx="600" cy="270" r="4"></circle>
+                                                            <circle cx="700" cy="220" r="4"></circle>
+                                                            <circle cx="800" cy="250" r="4"></circle>
+                                                            <circle cx="900" cy="200" r="4"></circle>
+                                                            <circle cx="1000" cy="230" r="4"></circle>
+                                                        </g>
+                                                    </svg>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Team Management -->
+                                    <div class="col-lg-6 col-md-12 pt-4">
+                                        <div class="team-management">
+                                            <div class="team-container table-section">
+                                                <div class="main-content">
+                                                    <div class="table-header">
+                                                        <h1>Team</h1>
+                                                        <div class="search-container">
+                                                            <input type="text" id="searchInput" class="search-input"
+                                                                placeholder="Search users...">
+                                                            <i class="fas fa-search search-icon"></i>
+                                                        </div>
+                                                    </div>
+
+                                                    <!-- Table Container -->
+                                                    <div class="table-container">
+                                                        <table class="user-table">
+                                                            <thead>
+                                                                <tr>
+                                                                    <th>Photo</th>
+                                                                    <th>Info</th>
+                                                                    <th>Name</th>
+                                                                    <th>Action</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody id="userTableBody">
+                                                                <!-- User 1 - Admin -->
+                                                                <tr>
+                                                                    <td><img src="./assets/images/profile/client1.jpg"
+                                                                            alt="John Smith" class="user-photo"></td>
+                                                                    <td><span class="user-info">Admin</span></td>
+                                                                    <td><span class="user-name">John Smith</span></td>
+                                                                    <td class="text-center action-btns"><button
+                                                                            class="btn0" onclick="openModal(this)"><i
+                                                                                class="fa-solid fa-list"></i></button>
+                                                                    </td>
+                                                                    <!-- Hidden user data -->
+                                                                    <td class="user-data" style="display: none;">
+                                                                        <span
+                                                                            class="data-photo">./assets/images/profile/client1.jpg</span>
+                                                                        <span class="data-name">John Smith</span>
+                                                                        <span class="data-role">Admin</span>
+                                                                        <span class="data-mobile">+1 (555)
+                                                                            123-4567</span>
+                                                                        <span
+                                                                            class="data-email">john.smith@company.com</span>
+                                                                    </td>
+                                                                </tr>
+
+                                                                <!-- User 2 - Member -->
+                                                                <tr>
+                                                                    <td><img src="./assets/images/profile/client2.jpg"
+                                                                            alt="Sarah Johnson" class="user-photo"></td>
+                                                                    <td><span class="user-info">Member</span></td>
+                                                                    <td><span class="user-name">Sarah Johnson</span>
+                                                                    </td>
+                                                                    <td class="text-center action-btns"><button
+                                                                            class="btn0" onclick="openModal(this)"><i
+                                                                                class="fa-solid fa-list"></i></button>
+                                                                    </td>
+                                                                    <!-- Hidden user data -->
+                                                                    <td class="user-data" style="display: none;">
+                                                                        <span
+                                                                            class="data-photo">./assets/images/profile/client2.jpg</span>
+                                                                        <span class="data-name">Sarah Johnson</span>
+                                                                        <span class="data-role">Member</span>
+                                                                        <span class="data-mobile">+1 (555)
+                                                                            234-5678</span>
+                                                                        <span
+                                                                            class="data-email">sarah.johnson@company.com</span>
+                                                                    </td>
+                                                                </tr>
+
+                                                                <!-- User 3 - Moderator -->
+                                                                <tr>
+                                                                    <td><img src="./assets/images/profile/client3.jpg"
+                                                                            alt="Mike Davis" class="user-photo"></td>
+                                                                    <td><span class="user-info">Moderator</span></td>
+                                                                    <td><span class="user-name">Mike Davis</span></td>
+                                                                    <td class="text-center action-btns"><button
+                                                                            class="btn0" onclick="openModal(this)"><i
+                                                                                class="fa-solid fa-list"></i></button>
+                                                                    </td>
+                                                                    <!-- Hidden user data -->
+                                                                    <td class="user-data" style="display: none;">
+                                                                        <span
+                                                                            class="data-photo">./assets/images/profile/client3.jpg</span>
+                                                                        <span class="data-name">Mike Davis</span>
+                                                                        <span class="data-role">Moderator</span>
+                                                                        <span class="data-mobile">+1 (555)
+                                                                            345-6789</span>
+                                                                        <span
+                                                                            class="data-email">mike.davis@company.com</span>
+                                                                    </td>
+                                                                </tr>
+
+                                                                <!-- User 4 - Member -->
+                                                                <tr>
+                                                                    <td><img src="./assets/images/profile/client4.jpg"
+                                                                            alt="Emily Wilson" class="user-photo"></td>
+                                                                    <td><span class="user-info">Member</span></td>
+                                                                    <td><span class="user-name">Emily Wilson</span></td>
+                                                                    <td class="text-center action-btns"><button
+                                                                            class="btn0" onclick="openModal(this)"><i
+                                                                                class="fa-solid fa-list"></i></button>
+                                                                    </td>
+                                                                    <!-- Hidden user data -->
+                                                                    <td class="user-data" style="display: none;">
+                                                                        <span
+                                                                            class="data-photo">./assets/images/profile/client4.jpg</span>
+                                                                        <span class="data-name">Emily Wilson</span>
+                                                                        <span class="data-role">Member</span>
+                                                                        <span class="data-mobile">+1 (555)
+                                                                            456-7890</span>
+                                                                        <span
+                                                                            class="data-email">emily.wilson@company.com</span>
+                                                                    </td>
+                                                                </tr>
+
+                                                                <!-- User 5 - Admin -->
+                                                                <tr>
+                                                                    <td><img src="./assets/images/profile/client5.jpg"
+                                                                            alt="David Brown" class="user-photo"></td>
+                                                                    <td><span class="user-info">Admin</span></td>
+                                                                    <td><span class="user-name">David Brown</span></td>
+                                                                    <td class="text-center action-btns"><button
+                                                                            class="btn0" onclick="openModal(this)"><i
+                                                                                class="fa-solid fa-list"></i></button>
+                                                                    </td>
+                                                                    <!-- Hidden user data -->
+                                                                    <td class="user-data" style="display: none;">
+                                                                        <span
+                                                                            class="data-photo">./assets/images/profile/client5.jpg</span>
+                                                                        <span class="data-name">David Brown</span>
+                                                                        <span class="data-role">Admin</span>
+                                                                        <span class="data-mobile">+1 (555)
+                                                                            567-8901</span>
+                                                                        <span
+                                                                            class="data-email">david.brown@company.com</span>
+                                                                    </td>
+                                                                </tr>
+
+                                                                <!-- User 6 - Member -->
+                                                                <tr>
+                                                                    <td><img src="./assets/images/profile/client6.jpg"
+                                                                            alt="Lisa Anderson" class="user-photo"></td>
+                                                                    <td><span class="user-info">Member</span></td>
+                                                                    <td><span class="user-name">Lisa Anderson</span>
+                                                                    </td>
+                                                                    <td class="text-center action-btns"><button
+                                                                            class="btn0" onclick="openModal(this)"><i
+                                                                                class="fa-solid fa-list"></i></button>
+                                                                    </td>
+                                                                    <!-- Hidden user data -->
+                                                                    <td class="user-data" style="display: none;">
+                                                                        <span
+                                                                            class="data-photo">./assets/images/profile/client6.jpg</span>
+                                                                        <span class="data-name">Lisa Anderson</span>
+                                                                        <span class="data-role">Member</span>
+                                                                        <span class="data-mobile">+1 (555)
+                                                                            678-9012</span>
+                                                                        <span
+                                                                            class="data-email">lisa.anderson@company.com</span>
+                                                                    </td>
+                                                                </tr>
+
+                                                                <!-- User 7 - Moderator -->
+                                                                <tr>
+                                                                    <td><img src="./assets/images/profile/client7.jpg"
+                                                                            alt="James Taylor" class="user-photo"></td>
+                                                                    <td><span class="user-info">Moderator</span></td>
+                                                                    <td><span class="user-name">James Taylor</span></td>
+                                                                    <td class="text-center action-btns"><button
+                                                                            class="btn0" onclick="openModal(this)"><i
+                                                                                class="fa-solid fa-list"></i></button>
+                                                                    </td>
+                                                                    <!-- Hidden user data -->
+                                                                    <td class="user-data" style="display: none;">
+                                                                        <span
+                                                                            class="data-photo">./assets/images/profile/client7.jpg</span>
+                                                                        <span class="data-name">James Taylor</span>
+                                                                        <span class="data-role">Moderator</span>
+                                                                        <span class="data-mobile">+1 (555)
+                                                                            789-0123</span>
+                                                                        <span
+                                                                            class="data-email">james.taylor@company.com</span>
+                                                                    </td>
+                                                                </tr>
+
+                                                                <!-- User 8 - Member -->
+                                                                <tr>
+                                                                    <td><img src="./assets/images/profile/client8.jpg"
+                                                                            alt="Maria Garcia" class="user-photo"></td>
+                                                                    <td><span class="user-info">Member</span></td>
+                                                                    <td><span class="user-name">Maria Garcia</span></td>
+                                                                    <td class="text-center action-btns"><button
+                                                                            class="btn0" onclick="openModal(this)"><i
+                                                                                class="fa-solid fa-list"></i></button>
+                                                                    </td>
+                                                                    <!-- Hidden user data -->
+                                                                    <td class="user-data" style="display: none;">
+                                                                        <span
+                                                                            class="data-photo">./assets/images/profile/client8.jpg</span>
+                                                                        <span class="data-name">Maria Garcia</span>
+                                                                        <span class="data-role">Member</span>
+                                                                        <span class="data-mobile">+1 (555)
+                                                                            890-1234</span>
+                                                                        <span
+                                                                            class="data-email">maria.garcia@company.com</span>
+                                                                    </td>
+                                                                </tr>
+
+                                                                <!-- User 9 - Admin -->
+                                                                <tr>
+                                                                    <td><img src="./assets/images/profile/client9.jpg"
+                                                                            alt="Robert Miller" class="user-photo"></td>
+                                                                    <td><span class="user-info">Admin</span></td>
+                                                                    <td><span class="user-name">Robert Miller</span>
+                                                                    </td>
+                                                                    <td class="text-center action-btns"><button
+                                                                            class="btn0" onclick="openModal(this)"><i
+                                                                                class="fa-solid fa-list"></i></button>
+                                                                    </td>
+                                                                    <!-- Hidden user data -->
+                                                                    <td class="user-data" style="display: none;">
+                                                                        <span
+                                                                            class="data-photo">./assets/images/profile/client9.jpg</span>
+                                                                        <span class="data-name">Robert Miller</span>
+                                                                        <span class="data-role">Admin</span>
+                                                                        <span class="data-mobile">+1 (555)
+                                                                            901-2345</span>
+                                                                        <span
+                                                                            class="data-email">robert.miller@company.com</span>
+                                                                    </td>
+                                                                </tr>
+
+                                                                <!-- User 10 - Member -->
+                                                                <tr>
+                                                                    <td><img src="./assets/images/profile/client10.jpg"
+                                                                            alt="Jennifer Lee" class="user-photo"></td>
+                                                                    <td><span class="user-info">Member</span></td>
+                                                                    <td><span class="user-name">Jennifer Lee</span></td>
+                                                                    <td class="text-center action-btns"><button
+                                                                            class="btn0" onclick="openModal(this)"><i
+                                                                                class="fa-solid fa-list"></i></button>
+                                                                    </td>
+                                                                    <!-- Hidden user data -->
+                                                                    <td class="user-data" style="display: none;">
+                                                                        <span
+                                                                            class="data-photo">./assets/images/profile/client10.jpg</span>
+                                                                        <span class="data-name">Jennifer Lee</span>
+                                                                        <span class="data-role">Member</span>
+                                                                        <span class="data-mobile">+1 (555)
+                                                                            012-3456</span>
+                                                                        <span
+                                                                            class="data-email">jennifer.lee@company.com</span>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+
+                                                        <!-- Modal -->
+                                                        <div id="userModal" class="modal">
+                                                            <div class="modal-content">
+                                                                <div class="modal-header">
+                                                                    <h2>Team Details</h2>
+                                                                    <span class="close"><i
+                                                                            class="fa-solid fa-xmark"></i></span>
+                                                                </div>
+                                                                <div class="modal-body">
+                                                                    <div class="user-detail">
+                                                                        <img id="modalPhoto" class="modal-photo" src=""
+                                                                            alt="User Photo">
+                                                                        <div class="user-detail-info">
+                                                                            <h3 id="modalName"></h3>
+                                                                            <p id="modalRole"></p>
+                                                                        </div>
+                                                                    </div>
+
+                                                                    <div class="detail-item">
+                                                                        <label>Mobile Number:</label>
+                                                                        <span id="modalMobile"></span>
+                                                                    </div>
+
+                                                                    <div class="detail-item">
+                                                                        <label>Email:</label>
+                                                                        <span id="modalEmail"></span>
+                                                                    </div>
+
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Permanence Section -->
+                        <div class="performance-section pt-4">
+                            <div class="container-fluid">
+                                <h4 class="title-name">Performance</h4>
+                                <div class="row g-4">
+                                    <div class="col-lg-3 col-md-6 col-sm-6">
+                                        <div class="progress-card" data-aos="fade-up" data-aos-delay="300">
+                                            <div class="progress-circle">
+                                                <svg viewBox="0 0 120 120">
+                                                    <circle class="bg-circle" cx="60" cy="60" r="52"></circle>
+                                                    <circle class="progress-ring progress-90" cx="60" cy="60" r="52"
+                                                        stroke-dasharray="326.73" stroke-dashoffset="326.73"></circle>
+                                                </svg>
+                                                <div class="progress-text">90%</div>
+                                            </div>
+                                            <div class="progress-label">Completed</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-3 col-md-6 col-sm-6">
+                                        <div class="progress-card" data-aos="fade-up" data-aos-delay="200">
+                                            <div class="progress-circle">
+                                                <svg viewBox="0 0 120 120">
+                                                    <circle class="bg-circle" cx="60" cy="60" r="52"></circle>
+                                                    <circle class="progress-ring progress-95" cx="60" cy="60" r="52"
+                                                        stroke-dasharray="326.73" stroke-dashoffset="326.73"></circle>
+                                                </svg>
+                                                <div class="progress-text">95%</div>
+                                            </div>
+                                            <div class="progress-label">Clients</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-3 col-md-6 col-sm-6">
+                                        <div class="progress-card" data-aos="fade-up" data-aos-delay="400">
+                                            <div class="progress-circle">
+                                                <svg viewBox="0 0 120 120">
+                                                    <circle class="bg-circle" cx="60" cy="60" r="52"></circle>
+                                                    <circle class="progress-ring progress-98" cx="60" cy="60" r="52"
+                                                        stroke-dasharray="326.73" stroke-dashoffset="326.73"></circle>
+                                                </svg>
+                                                <div class="progress-text">98%</div>
+                                            </div>
+                                            <div class="progress-label">Profitable</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-3 col-md-6 col-sm-6">
+                                        <div class="progress-card" data-aos="fade-up" data-aos-delay="100">
+                                            <div class="progress-circle">
+                                                <svg viewBox="0 0 120 120">
+                                                    <circle class="bg-circle" cx="60" cy="60" r="52"></circle>
+                                                    <circle class="progress-ring progress-10" cx="60" cy="60" r="52"
+                                                        stroke-dasharray="326.73" stroke-dashoffset="326.73"></circle>
+                                                </svg>
+                                                <div class="progress-text">10%</div>
+                                            </div>
+                                            <div class="progress-label">Cancelled</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- JavaScript -->
+    <!-- <script src="./assets/js/bootstrap.min.js"></script> -->
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+    <script src="./assets/js/dashboard.js"></script>
+</body>
+<!-- Chart Section -->
+<script>
+    function setActiveButton(clickedButton) {
+        // Remove active class from all buttons
+        const buttons = document.querySelectorAll('.chartTime-btn');
+        buttons.forEach(btn => btn.classList.remove('active'));
+
+        // Add active class to clicked button
+        clickedButton.classList.add('active');
+    }
+</script>
+
+</html>

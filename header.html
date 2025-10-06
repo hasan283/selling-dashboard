@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Selling The Daily Fashion</title>
+    <link rel="icon" type="image/x-icon" href="./assets/images/logo/favicon.png">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/root.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <!-- Header Section -->
+    <!-- Header Section -->
+    <header class="header">
+        <!-- Navigation Header -->
+        <nav class="header-navbar">
+            <div class="container-fluid">
+                <div class="header-container d-flex justify-content-between align-items-center">
+                    <div class="header-left d-flex justify-content-left align-items-center">
+                        <div class="toggle-buttons">
+                            <!-- Open Button -->
+                            <button class="btn px-1 py-0 open-btn me-2">
+                                <img src="./assets/images/icons/toggleOpen.svg" alt="Toggle Open">
+                            </button>
+                            <!-- Close Button -->
+                            <button style="display: none;" class="btn close-btn px-1 py-0">
+                                <img src="./assets/images/icons/toggleClose.svg" alt="Toggle Close">
+                            </button>
+                        </div>
+                        <div class="logo">
+                            <a href="./index.html">
+                                <img src="./assets/images/logo/logo.png" alt="Logo">
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="header-right d-flex align-items-center">
+                        <!-- Header Messaging Option -->
+                        <div class="messaging-option">
+                            <ul class="d-flex align-items-center">
+                                <li><a class="message-item message fs-6 py-2 d-flex align-items-start" href="#"><i
+                                            class="fa-solid fa-envelope"></i> <span
+                                            style="width: 5px; height: 5px; border-radius: 50%; background: red; display: block;"></span></a>
+                                </li>
+                                <li><a class="message-item notification fs-6 py-2 d-flex align-items-start" href="#"><i
+                                            class="fa-solid fa-bell"></i> <span
+                                            style="width: 5px; height: 5px; border-radius: 50%; background: red; display: block;"></span></a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- Profile Action -->
+                        <div class="btn-group profile-action">
+
+                            <button type="button" class="btn dropdown-toggle profile-image" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                <div class="d-flex align-items-center">
+                                    <img src="./assets/images/profile/profile-image.jpg" alt="Profile Image">
+                                    <div class="profile-details ps-2">
+                                        <span class="name d-block">Karisma Nihan</span>
+                                        <span class="info">CEO</span>
+                                    </div>
+                                </div>
+                            </button>
+                            <ul class="dropdown-menu">
+                                <div class="profile-details dropdown-item fs-6 py-2">
+                                    <p class="name d-block">Karisma Nihan</p>
+                                    <p class="info mb-0">CEO</p>
+                                </div>
+                                <!-- <li><a class="dropdown-item fs-6 py-2 d-flex align-items-start" href="#">Message <span
+                                            style="width: 5px; height: 5px; border-radius: 50%; background: red; display: block;"></span></a>
+                                </li> -->
+                                <li><a class="dropdown-item fs-6 py-2" href="#">Profile</a></li>
+                                <li><a class="dropdown-item fs-6 py-2" href="#">Setting</a></li>
+                                <li><a class="dropdown-item fs-6 py-2" href="#">Invite</a></li>
+                                <li><a class="dropdown-item fs-6 py-2" href="#">Logout</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Container -->
+    <!-- Main Container -->
+    <!-- Main Container -->
+    <div class="main-container d-flex">
+        <!-- SIdebar -->
+        <aside class="sidebar" id="side_nav">
+            <div class="sidebar-container">
+                <ul class="list-sidebar px-0">
+                    <li>
+                        <a class="sidebarActive" href="./index.html"><i class="fas fa-tachometer-alt"></i>
+
+                            Dashboard</a>
+                    </li>
+                    <li><a href="./orders.html">
+                            <i class="fas fa-shopping-bag"></i>
+                            Orders
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./shipping.html"><i class="fas fa-truck-fast"></i>
+                            Shipping</a>
+                    </li>
+                    <li>
+                        <a href="./overview.html"><i class="fas fa-chart-bar"></i>
+
+                            Overview </a>
+                    </li>
+                    <li>
+                        <a href="./products.html"><i class="fas fa-box"></i>
+                            Products </a>
+                    </li>
+                    <li>
+                        <a href="./history.html"><i class="fas fa-history"></i>
+                            History </a>
+                    </li>
+                    <li><a href="./customers.html"><i class="fas fa-users"></i>
+                            Customers</a></li>
+                </ul>
+
+                <ul class="list-sidebar-bottom sticky-bottom px-0">
+                    <li>
+                        <a href="./support.html"><i class="fas fa-headset"></i>
+                            Support & Help</a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fas fa-arrow-right-from-bracket"></i>
+                            Log Out</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </aside>
+        <!-- Overlay for mobile view -->
+        <div class="overlay" id="overlay"></div>
+
+        <!-- Body Container -->
+        <div class="body-container">
+            <!-- Display Content -->
+            <div class="display-content">
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- JavaScript -->
+    <!-- <script src="./assets/js/bootstrap.min.js"></script> -->
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>

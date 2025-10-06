@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orders - Selling The Daily Fashion</title>
+    <link rel="icon" type="image/x-icon" href="./assets/images/logo/favicon.png">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/root.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <!-- Header Section -->
+    <!-- Header Section -->
+    <header class="header">
+        <!-- Navigation Header -->
+        <nav class="header-navbar">
+            <div class="container-fluid">
+                <div class="header-container d-flex justify-content-between align-items-center">
+                    <div class="header-left d-flex justify-content-left align-items-center">
+                        <div class="toggle-buttons">
+                            <!-- Open Button -->
+                            <button class="btn px-1 py-0 open-btn me-2">
+                                <img src="./assets/images/icons/toggleOpen.svg" alt="Toggle Open">
+                            </button>
+                            <!-- Close Button -->
+                            <button style="display: none;" class="btn close-btn px-1 py-0">
+                                <img src="./assets/images/icons/toggleClose.svg" alt="Toggle Close">
+                            </button>
+                        </div>
+                        <div class="logo">
+                            <a href="./index.html">
+                                <img src="./assets/images/logo/logo.png" alt="Logo">
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="header-right d-flex align-items-center">
+                        <!-- Header Messaging Option -->
+                        <div class="messaging-option">
+                            <ul class="d-flex align-items-center">
+                                <li><a class="message-item message fs-6 py-2 d-flex align-items-start" href="#"><i
+                                            class="fa-solid fa-envelope"></i> <span
+                                            style="width: 5px; height: 5px; border-radius: 50%; background: red; display: block;"></span></a>
+                                </li>
+                                <li><a class="message-item notification fs-6 py-2 d-flex align-items-start" href="#"><i
+                                            class="fa-solid fa-bell"></i> <span
+                                            style="width: 5px; height: 5px; border-radius: 50%; background: red; display: block;"></span></a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- Profile Action -->
+                        <div class="btn-group profile-action">
+
+                            <button type="button" class="btn dropdown-toggle profile-image" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                <div class=" d-flex align-items-center">
+                                    <img src="./assets/images/profile/profile-image.jpg" alt="Profile Image">
+                                    <div class="profile-details ps-2">
+                                        <span class="name d-block">Karisma Nihan</span>
+                                        <span class="info">CEO</span>
+                                    </div>
+                                </div>
+                            </button>
+                            <ul class="dropdown-menu">
+                                <div class="profile-details dropdown-item fs-6 py-2">
+                                    <p class="name d-block">Karisma Nihan</p>
+                                    <p class="info mb-0">CEO</p>
+                                </div>
+                                <!-- <li><a class="dropdown-item fs-6 py-2 d-flex align-items-start" href="#">Message <span
+                                            style="width: 5px; height: 5px; border-radius: 50%; background: red; display: block;"></span></a>
+                                </li> -->
+                                <li><a class="dropdown-item fs-6 py-2" href="#">Profile</a></li>
+                                <li><a class="dropdown-item fs-6 py-2" href="#">Setting</a></li>
+                                <li><a class="dropdown-item fs-6 py-2" href="#">Invite</a></li>
+                                <li><a class="dropdown-item fs-6 py-2" href="#">Logout</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Container -->
+    <!-- Main Container -->
+    <!-- Main Container -->
+    <div class="main-container d-flex">
+        <!-- SIdebar -->
+        <aside class="sidebar" id="side_nav">
+            <div class="sidebar-container">
+                <ul class="list-sidebar px-0">
+                    <li>
+                        <a href="./index.html"><i class="fas fa-tachometer-alt"></i>
+
+                            Dashboard</a>
+                    </li>
+                    <li><a class="sidebarActive" href="./orders.html">
+                            <i class="fas fa-shopping-bag"></i>
+                            Orders
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./shipping.html"><i class="fas fa-truck-fast"></i>
+                            Shipping</a>
+                    </li>
+                    <li>
+                        <a href="./overview.html"><i class="fas fa-chart-bar"></i>
+
+                            Overview </a>
+                    </li>
+                    <li>
+                        <a href="./products.html"><i class="fas fa-box"></i>
+                            Products </a>
+                    </li>
+                    <li>
+                        <a href="./history.html"><i class="fas fa-history"></i>
+                            History </a>
+                    </li>
+                    <li><a href="./customers.html"><i class="fas fa-users"></i>
+                            Customers</a></li>
+                </ul>
+
+                <ul class="list-sidebar-bottom sticky-bottom px-0">
+                    <li>
+                        <a href="./support.html"><i class="fas fa-headset"></i>
+                            Support & Help</a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fas fa-arrow-right-from-bracket"></i>
+                            Log Out</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </aside>
+        <!-- Overlay for mobile view -->
+        <div class="overlay" id="overlay"></div>
+
+        <!-- Body Container -->
+        <div class="body-container">
+            <!-- Display Content -->
+            <div class="display-content">
+                <!-- Orders Dashboard -->
+                <div class="dashboard-order">
+                    <div class="container-fluid">
+                        <h4 class="title-name">Order Management</h4>
+
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-number" id="totalOrders">0</div>
+                                <div class="stat-label">Total Orders</div>
+                                <div class="stat-change positive">▲ 25.2% last week</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number" id="totalItems">0</div>
+                                <div class="stat-label">Order Items over time</div>
+                                <div class="stat-change positive">▲ 18.2% last week</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number" id="returnOrders">0</div>
+                                <div class="stat-label">Returns Orders</div>
+                                <div class="stat-change negative">▼ 1.2% last week</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number" id="fulfilledOrders">0</div>
+                                <div class="stat-label">Fulfilled orders over time</div>
+                                <div class="stat-change positive">▲ 12.2% last week</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="container-fluid">
+                        <div class="table-section">
+                            <div class="main-content">
+                                <div class="table-header">
+                                    <div class="tabs">
+                                        <button class="tab active" data-status="all">All</button>
+                                        <button class="tab" data-status="pending">Pending</button>
+                                        <button class="tab" data-status="completed">Completed</button>
+                                        <button class="tab" data-status="canceled">Canceled</button>
+                                        <button class="tab" data-status="undefined">Undefined</button>
+                                    </div>
+
+                                    <div class="search-container">
+                                        <input type="text" id="searchInput" class="search-input"
+                                            placeholder="Search Product">
+                                        <i class="fas fa-search search-icon"></i>
+                                    </div>
+                                </div>
+
+                                <!-- Table Container -->
+                                <div class="table-container">
+                                    <table id="ordersTable">
+                                        <thead>
+                                            <tr>
+                                                <th>Order ID</th>
+                                                <th>Item</th>
+                                                <th>Status</th>
+                                                <th>Quantity</th>
+                                                <th>Unit Price</th>
+                                                <th>Tax</th>
+                                                <th>Total Amount</th>
+                                                <th>Action</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="tableBody">
+                                            <!-- Table rows will be generated by JavaScript -->
+                                        </tbody>
+                                    </table>
+
+                                    <!-- Table Modal -->
+                                    <div id="paymentModal" class="modal">
+                                        <div class="modal-content mt-lg-5">
+                                            <div class="modal-header">
+                                                <h3>Payment Details</h3>
+                                                <button class="close"><i class="fa-solid fa-xmark"></i></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <div style="background: black; color: #ffffff;" class="order-info">
+                                                    <h4 class="text-white" id="modalOrderId">Order #1002</h4>
+                                                    <p class="text-white" id="modalItemName">iPhone 15 Pro - Electronics
+                                                    </p>
+                                                </div>
+                                                <div class="payment-row">
+                                                    <span class="payment-label">Unit Price: </span>
+                                                    <span class="payment-value" id="modalUnitPrice">$120.00</span>
+                                                </div>
+                                                <div class="payment-row">
+                                                    <span class="payment-label">Quantity: </span>
+                                                    <span class="payment-value" id="modalQuantity">3</span>
+                                                </div>
+                                                <div class="payment-row">
+                                                    <span class="payment-label">Subtotal: </span>
+                                                    <span class="payment-value" id="modalSubtotal">$360.00</span>
+                                                </div>
+                                                <div class="payment-row text-success">
+                                                    <span class="payment-label">Discount (10%): </span>
+                                                    <span class="payment-value" id="modalDiscount">-$36.00</span>
+                                                </div>
+                                                <div class="payment-row text-primary">
+                                                    <span class="payment-label">Shipping Cost: </span>
+                                                    <span class="payment-value" id="modalShipping">$20.00</span>
+                                                </div>
+                                                <div class="payment-row text-danger">
+                                                    <span class="payment-label">Tax (8%): </span>
+                                                    <span class="payment-value" id="modalTax">$27.52</span>
+                                                </div>
+                                                <div class="payment-row total-amount">
+                                                    <span class="payment-label">Total Amount: </span>
+                                                    <span class="payment-value" id="modalTotal">$371.52</span>
+                                                </div>
+                                                <div style="display: flex; justify-content: center; align-items: center; flex-direction: column; margin-top: 10px;"
+                                                    class="button-container ">
+                                                    <button class="download-btn" id="downloadInvoiceBtn">Download
+                                                        Invoice</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- JavaScript -->
+    <!-- <script src="./assets/js/bootstrap.min.js"></script> -->
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+    <script src="./assets/js/orders.js"></script>
+</body>
+
+</html>
